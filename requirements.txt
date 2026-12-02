@@ -1,0 +1,9 @@
+streamlit>=1.50
+SQLAlchemy>=2.0
+pandas>=2.1
+numpy>=1.26
+plotly>=5.20
+bcrypt>=4.1
+python-dotenv>=1.0
+# Only needed if you switch DATABASE_URL to MySQL:
+mysql-connector-python>=9.0
